@@ -4,7 +4,7 @@ from flask import Flask, flash, redirect, render_template, request, session, url
 from werkzeug.security import check_password_hash, generate_password_hash
 
 from database import (
-    cancel_booking, create_booking, create_location, create_user, get_booking,
+    cancel_booking, create_booking, create_location, create_user,
     get_dashboard_stats, get_location, get_locations, get_user_by_email,
     get_user_by_id, get_user_bookings, get_all_bookings, init_db
 )
